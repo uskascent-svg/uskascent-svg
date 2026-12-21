@@ -61,32 +61,27 @@ Let's connect
 
 ## 🔹 `❯ ls ~/projects --featured`
 
-Selected projects, with concise summaries, technology stacks, and available links.
+Three security-focused repositories demonstrating applied work across security operations, threat analysis, event triage and evidence integrity. Project status and limitations are stated explicitly.
 
-| Project | What it does | Technology stack | Demo | Source code |
+| Project | Domain contribution | Verified implementation stack | Status | Source code |
 |---|---|---|---|---|
-| **ASCENT SAFETY** | AI-assisted cybersecurity monitoring and threat analysis. | Next.js, React, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL, SQLAlchemy | [Live Demo](https://ascent-safety-web.onrender.com) | [Repository](https://github.com/uskascent-svg/Ascent-Safety-) |
-| **E-Cycle** | Community-driven e-waste collection and recycling management. | HTML, CSS, JavaScript, Python, Flask, SQLite | [Live Demo](https://e-cycle-xyv5.onrender.com) | [Repository](https://github.com/uskascent-svg/E-cycle) |
-| **Raju's Royal Artifacts** | Gemini-powered conversational shopping and bargaining agent. | Python, Google Gemini, Google ADK, FastAPI, HTML, CSS, JavaScript | Local demo | [Repository](https://github.com/uskascent-svg/Utkarsh-Raju-shop-agent) |
-| **Black Hole Simulation** | Interactive black-hole physics and gravitational lensing visualisation. | C++, OpenGL, GLEW, GLFW, GLM, CMake, GPU shaders | Local demo | [Repository](https://github.com/uskascent-svg/black_hole) |
-| **SOC-IO** | Offline-first security event ingestion, detection, and triage. | Python, SQLite, JSONL, Windows Sysmon, CLI, unittest | Local prototype | [Repository](https://github.com/uskascent-svg/soc-io) |
-| **AscentIntegrity** | Cryptographic evidence integrity, verification, and audit tracking. | React, TypeScript, Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, SHA-256, EVM | Local demo | [Repository](https://github.com/uskascent-svg/AscentIntegrity) |
+| **ASCENT SAFETY** | Modular security-operations platform for explainable phishing and content analysis, security-event ingestion, threat-intelligence enrichment, analyst workflows, reporting and evidence-backed dashboards. | Next.js, TypeScript, React, Three.js, Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker | Active development; deployment and integrations are configuration-dependent. | [Repository](https://github.com/uskascent-svg/Ascent-Safety-) |
+| **SOC-IO** | Offline-first SOC investigation toolkit that normalizes JSONL security events, applies transparent deterministic triage rules, supports opt-in Windows Sysmon collection, and records local analysis runs. | Python, JSONL, SQLite, Windows Sysmon, CLI, unittest | Experimental lab prototype; not a production SIEM. | [Repository](https://github.com/uskascent-svg/soc-io) |
+| **AscentIntegrity** | Evidence-integrity workflow for secure intake, SHA-256 digest verification, version records, audit events and optional EVM blockchain digest anchoring. | React, TypeScript, Vite, Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Solidity, Web3 | Development scaffold; security and authorization gaps are documented. | [Repository](https://github.com/uskascent-svg/AscentIntegrity) |
 
 ## 🔹 `❯ ls ~/stack`
 
 ```bash
-CYBERSECURITY/   Wazuh, SOC-operations, threat-detection, vulnerability-assessment
-NETWORKING/      network-security, DNS, TCP/IP, OSI, TLS-HTTPS, VPNs
-DEVELOPMENT/     Python, C++, Java, JavaScript, TypeScript, React, Node.js, FastAPI, Flask
-BACKEND/         SQLAlchemy, REST-APIs (learning), Postman (learning)
-DATABASES/       MySQL, PostgreSQL, MongoDB, Redis (learning)
-CLOUD/           AWS, Azure, Google-Cloud, cloud-CLI-tools
-INFRASTRUCTURE/  Docker, Kubernetes, Terraform, Ansible, Linux, Bash
-DEVOPS/          CI-CD, GitHub-Actions, Git, GitHub, pytest
-AI-VISION/       YOLO, PyTorch, Google-ADK, Antigravity
-DEVELOPER-TOOLS/ VS-Code, Visual-Studio
-PAYMENTS/        Razorpay, Stripe
-SECURITY-LABS/   Kali-Linux
+SECURITY-OPS/    Security-event analysis, alert triage, detection logic, incident workflows
+THREAT-ANALYSIS/ Phishing analysis, suspicious-indicator extraction, evidence-led investigation
+NETWORKING/      TCP/IP, DNS, OSI, TLS/HTTPS, VPN concepts, network-security fundamentals
+DEVELOPMENT/     Python, C++, Java, JavaScript, TypeScript, React, FastAPI, Flask, Node.js
+BACKEND-DATA/    REST APIs, SQLAlchemy, PostgreSQL, MySQL, MongoDB, SQLite
+CLOUD/           AWS, Azure, Google Cloud — learning and hands-on practice
+INFRASTRUCTURE/  Linux, Bash, Docker; Kubernetes, Terraform, Ansible — learning
+DEVOPS/          Git, GitHub, CI/CD, GitHub Actions, pytest and validation workflows
+AI-SECURITY/     Explainable analysis, optional ML workflows, model evaluation concepts
+TOOLS/           VS Code, Visual Studio, Kali Linux
 ```
 
 <p align="center">
@@ -110,17 +105,16 @@ utkarsh@cloud:~$ _
 
 ## 🔹 `❯ cat ~/skills.md`
 
-- **Cybersecurity:** Wazuh, SOC operations, threat detection and vulnerability assessment.
-- **Networking:** Network security fundamentals, DNS, TCP/IP, TLS/HTTPS and VPNs.
-- **Development:** Python, C++, Java, JavaScript, TypeScript, React, Node.js, FastAPI and Flask.
-- **Cloud & infrastructure:** AWS, Microsoft Azure, Google Cloud, cloud CLI tools, Docker, Kubernetes, Terraform, Ansible, Linux and Bash.
-- **DevOps & collaboration:** CI/CD, GitHub Actions, Git and GitHub.
-- **Databases & testing:** MySQL, PostgreSQL, MongoDB and pytest.
-- **AI & computer vision:** YOLO, PyTorch, Google ADK and Antigravity.
-- **Developer tools & payments:** VS Code, Visual Studio, Razorpay and Stripe.
-- **Currently learning:** R, Redis, automated testing, REST APIs, Postman, Parrot OS and Raspberry Pi.
+- **Security operations:** Security-event normalization, deterministic alert triage, investigation workflows, detection-rule reasoning and security reporting.
+- **Threat analysis:** Phishing and suspicious-content analysis, indicator extraction, evidence-based findings and threat-intelligence enrichment concepts.
+- **Network security:** TCP/IP, DNS, OSI, TLS/HTTPS, VPN fundamentals and network-security analysis.
+- **Programming & application engineering:** Python, C++, Java, JavaScript, TypeScript, React, FastAPI, Flask and Node.js.
+- **Backend & data engineering:** REST API design, SQLAlchemy, PostgreSQL, MySQL, MongoDB, SQLite and database migrations.
+- **Cloud & infrastructure:** AWS, Azure, Google Cloud, Linux, Bash and Docker; building further depth in cloud security, IAM and infrastructure automation.
+- **Engineering workflow:** Git, GitHub, CI/CD, GitHub Actions, pytest, unit/regression testing and technical documentation.
+- **Applied security projects:** SOC-style event triage, explainable threat analysis, cryptographic integrity verification and auditability.
 
-I focus on connecting skills to reproducible labs, repositories, tests and write-ups rather than listing unverified credentials.
+**Working approach:** Build, test, document and validate security capabilities in authorized labs. Distinguish implemented functionality from planned integrations, experimental features and learning goals; never present a prototype as a production control.
 
 ## 🔹 `❯ tail -f ~/learning.log`
 
@@ -133,15 +127,19 @@ I focus on connecting skills to reproducible labs, repositories, tests and write
 
 ## 🔹 About Me
 
-I am an Information Technology Engineering student at MET BKC IOE, Nashik, interested in cybersecurity, SOC operations, threat detection, network security, vulnerability assessment, cloud computing and AI-assisted security.
+I am an Information Technology Engineering student at MET BKC IOE, Nashik, building toward **Security Operations, Detection Engineering and Cloud Security**.
 
-I enjoy turning what I learn into practical projects and security solutions. My work and learning focus on Python, Linux, networking, web security, Wazuh and AI/ML. One project I am especially proud of is my Email Phishing Detection System, where I explored phishing techniques and built a system to analyze emails, links and suspicious patterns.
+My technical work is centered on practical security engineering: analyzing suspicious content, structuring and triaging security events, designing explainable detection workflows, working with backend APIs and databases, and strengthening evidence integrity and audit trails. Through ASCENT SAFETY, SOC-IO and AscentIntegrity, I explore different layers of the security lifecycle—from signal and investigation to integrity verification.
 
-I believe in learning cybersecurity through hands-on projects, CTFs, labs, testing and clear technical documentation.
+**Domain focus**
+- **SOC & Blue Team:** event normalization, alert triage, investigation workflows, detection logic and security reporting.
+- **Threat & application security:** phishing analysis, suspicious indicators, API security fundamentals and evidence-driven analysis.
+- **Cloud security foundations:** Linux, networking, IAM concepts, cloud services, logging, monitoring and secure infrastructure practices.
+- **Security engineering:** Python automation, backend services, databases, testing, auditability and clear technical documentation.
 
-**Career direction:** Build a strong foundation as a SOC Analyst, then grow toward cloud security and AI-assisted security engineering.
+**What I am looking to contribute:** cybersecurity / SOC analyst internships and entry-level opportunities involving security monitoring, alert investigation, threat analysis, vulnerability assessment, Python automation, Linux, networking or cloud-security operations. I value real telemetry, reproducible tests, clear evidence and honest reporting of technical limitations.
 
-I am interested in cybersecurity internships and project opportunities where I can apply my skills, contribute to practical challenges and learn from experienced professionals.
+**Career direction:** Grow from a strong SOC and detection-engineering foundation into cloud security and AI-assisted security engineering.
 
 ## 🔹 `❯ ssh collab@utkarsh`
 
