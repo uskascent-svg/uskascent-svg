@@ -41,7 +41,7 @@ Let's connect
 
 <a href="https://www.linkedin.com/in/utkarsh-khairnar-7a467237b/" title="Connect on LinkedIn"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn — Connect"/></a>&nbsp;
 <a href="mailto:uskascent@gmail.com" title="Send an email"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Email — Contact"/></a>&nbsp;
-<a href="https://ascent-u3-portfolio.lovable.app" title="Explore portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-16A6C9?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Portfolio — Explore"/></a>
+<a href="https://uskascent-svg.github.io/AscentU3/" title="Explore portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-16A6C9?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Portfolio — Explore"/></a>
 </div>
 
 <p align="center">
@@ -150,7 +150,7 @@ My technical work is centered on practical security engineering: analyzing suspi
 <a href="https://www.linkedin.com/in/utkarsh-khairnar-7a467237b/" title="Connect on LinkedIn"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn — Connect"/></a>&nbsp;
 <a href="https://leetcode.com/u/AscentU3/" title="View LeetCode profile"><img src="https://img.shields.io/badge/LEETCODE-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="40" alt="LeetCode — Solve"/></a>&nbsp;
 <a href="mailto:uskascent@gmail.com" title="Send an email"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Email — Contact"/></a>&nbsp;
-<a href="https://ascent-u3-portfolio.lovable.app" title="Explore portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-16A6C9?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Portfolio — Explore"/></a>
+<a href="https://uskascent-svg.github.io/AscentU3/" title="Explore portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-16A6C9?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Portfolio — Explore"/></a>
 
 **DETECT. PREVENT. PROTECT.**
 
