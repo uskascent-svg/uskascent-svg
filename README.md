@@ -61,13 +61,13 @@ Let's connect
 
 ## 🔹 `❯ ls ~/projects --featured`
 
-Three security-focused repositories demonstrating applied work across security operations, threat analysis, event triage and evidence integrity. Project status and limitations are stated explicitly.
+Three security-focused projects spanning security operations, event triage and applied cryptography. Project status, test evidence and limitations are stated explicitly.
 
 | Project | Domain contribution | Verified implementation stack | Status | Source code |
 |---|---|---|---|---|
 | **ASCENT SAFETY** | Modular security-operations platform for explainable phishing and content analysis, security-event ingestion, threat-intelligence enrichment, analyst workflows, reporting and evidence-backed dashboards. | Next.js, TypeScript, React, Three.js, Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker | Active development; deployment and integrations are configuration-dependent. | [Repository](https://github.com/uskascent-svg/Ascent-Safety-) |
 | **SOC-IO** | Offline-first SOC investigation toolkit that normalizes JSONL security events, applies transparent deterministic triage rules, supports opt-in Windows Sysmon collection, and records local analysis runs. | Python, JSONL, SQLite, Windows Sysmon, CLI, unittest | Experimental lab prototype; not a production SIEM. | [Repository](https://github.com/uskascent-svg/soc-io) |
-| **AscentIntegrity** | Evidence-integrity workflow for secure intake, SHA-256 digest verification, version records, audit events and optional EVM blockchain digest anchoring. | React, TypeScript, Vite, Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Solidity, Web3 | Development scaffold; security and authorization gaps are documented. | [Repository](https://github.com/uskascent-svg/AscentIntegrity) |
+| **ASCENT StegoSafety** | Browser-side encrypted steganography for text, single files and multi-file ZIP bundles embedded in PNG images; local extraction with the same passphrase. | JavaScript, PNG LSB, Argon2id, XChaCha20-Poly1305, libsodium, JSZip, Playwright, pytest | Live web app; automated round-trip, wrong-password and tamper tests pass. Cross-device Android validation and independent security audit remain outstanding. | [Live app](https://ascent-stegosafety.onrender.com) · [Repository](https://github.com/uskascent-svg/StegoSafety) |
 
 ## 🔹 `❯ ls ~/stack`
 
