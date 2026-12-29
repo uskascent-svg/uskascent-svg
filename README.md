@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/utkarsh-neon.svg" width="100%" alt="UTKARSH - Cybersecurity and Cloud Engineer animated neon logo"/>
+  <img src="./assets/utkarsh-neon.svg" width="100%" alt="UTKARSH - IT engineering student focused on cybersecurity and cloud security"/>
 </div>
 
 <a href="https://uskascent-svg.github.io/uskascent-svg/terminal.html" title="Open the fully interactive ASCENT U3 terminal"><img src="https://raw.githubusercontent.com/uskascent-svg/uskascent-svg/main/assets/readme-terminal.svg" width="100%" alt="ASCENT U3 terminal typing character by character with a blinking cursor" style="max-width:100%;height:auto"/></a>
@@ -61,11 +61,12 @@ Let's connect
 
 ## 🔹 `❯ ls ~/projects --featured`
 
-Three security-focused projects spanning security operations, event triage and applied cryptography. Project status, test evidence and limitations are stated explicitly.
+Four security-focused projects spanning security operations, event triage, applied cryptography and evidence integrity. Project status, test evidence and limitations are stated explicitly.
 
 | Project | Domain contribution | Verified implementation stack | Status | Source code |
 |---|---|---|---|---|
 | **ASCENT SAFETY** | Modular security-operations platform for explainable phishing and content analysis, security-event ingestion, threat-intelligence enrichment, analyst workflows, reporting and evidence-backed dashboards. | Next.js, TypeScript, React, Three.js, Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker | Active development; deployment and integrations are configuration-dependent. | [Repository](https://github.com/uskascent-svg/Ascent-Safety-) |
+| **AscentIntegrity** | Evidence-integrity platform for SHA-256 verification, signed integrity certificates, chain-of-custody records and optional blockchain digest anchoring. | React, TypeScript, Vite, FastAPI, PostgreSQL, Alembic, Ed25519, Solidity, Web3 | Development scaffold; local stack and core workflows are documented, but production forensic use requires external trust-key distribution, managed secrets, hardened storage and independent validation. | [Repository](https://github.com/uskascent-svg/AscentIntegrity) |
 | **SOC-IO** | Offline-first SOC investigation toolkit that normalizes JSONL security events, applies transparent deterministic triage rules, supports opt-in Windows Sysmon collection, and records local analysis runs. | Python, JSONL, SQLite, Windows Sysmon, CLI, unittest | Experimental lab prototype; not a production SIEM. | [Repository](https://github.com/uskascent-svg/soc-io) |
 | **ASCENT StegoSafety** | Browser-side encrypted steganography for text, single files and multi-file ZIP bundles embedded in PNG images; local extraction with the same passphrase. | JavaScript, PNG LSB, Argon2id, XChaCha20-Poly1305, libsodium, JSZip, Playwright, pytest | Live web app; automated round-trip, wrong-password and tamper tests pass. Cross-device Android validation and independent security audit remain outstanding. | [Live app](https://ascent-stegosafety.onrender.com) · [Repository](https://github.com/uskascent-svg/StegoSafety) |
 
