@@ -47,9 +47,7 @@ Four security-focused projects across operations, investigation, cryptography an
 
 ## `❯ ./milestones --verified`
 
-- **2nd place — Hack-a-Night 2026**, PVGCOE Nashik, as part of **Team CodeVerse** (47 teams).
-
-I keep this section evidence-led. Certifications, rankings and contributions will be added when there is a public credential, event result or contribution record to link.
+I only list awards, certifications and competition results here when they are accurate and can be verified. This section will be updated when there is a confirmed achievement to share.
 
 ## `❯ ./stats --github`
 
