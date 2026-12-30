@@ -6,7 +6,7 @@
 
 ---
 
-## 🔹 `❯ ./contributions --city`
+## `❯ ./contributions --city`
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="ASCENT U3 3D contribution city in electric blue, cyan and deep navy"/>
