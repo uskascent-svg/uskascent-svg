@@ -72,22 +72,25 @@ Four security-focused projects spanning security operations, event triage, appli
 
 ## 🔹 `❯ ls ~/stack`
 
-```bash
-SECURITY-OPS/    Security-event analysis, alert triage, detection logic, incident workflows
-THREAT-ANALYSIS/ Phishing analysis, suspicious-indicator extraction, evidence-led investigation
-NETWORKING/      TCP/IP, DNS, OSI, TLS/HTTPS, VPN concepts, network-security fundamentals
-DEVELOPMENT/     Python, C++, Java, JavaScript, TypeScript, React, FastAPI, Flask, Node.js
-BACKEND-DATA/    REST APIs, SQLAlchemy, PostgreSQL, MySQL, MongoDB, SQLite
-CLOUD/           AWS, Azure, Google Cloud — learning and hands-on practice
-INFRASTRUCTURE/  Linux, Bash, Docker; Kubernetes, Terraform, Ansible — learning
-DEVOPS/          Git, GitHub, CI/CD, GitHub Actions, pytest and validation workflows
-AI-SECURITY/     Explainable analysis, optional ML workflows, model evaluation concepts
-TOOLS/           VS Code, Visual Studio, Kali Linux
-```
+```text
+PROGRAMMING & DEVELOPMENT/
+Python · C++ · C · Java · JavaScript · TypeScript · React · Tailwind CSS
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,nodejs,ts,react,mysql,postgres,mongodb,bash,linux,kali,docker,git,github,aws,gcp,azure,pytorch,terraform,githubactions,ansible,vscode&perline=7&theme=dark" alt="Programming languages and developer tools"/>
-</p>
+OPERATING SYSTEMS & NETWORKING/
+Linux · Ubuntu · Kali Linux · TCP/IP · DNS · SSH · HTTP/HTTPS · Windows Server
+
+CYBERSECURITY/
+Wazuh · SIEM · Nmap · Wireshark · OWASP Top 10 · MITRE ATT&CK · Cryptography · Threat Detection
+
+CLOUD & DEVOPS/
+AWS · Docker · Git · GitHub · Cloudflare · GitHub Actions · Render
+
+BACKEND & DATABASES/
+FastAPI · Flask · PostgreSQL · MySQL · SQLAlchemy · Supabase · SQLite · MongoDB
+
+AI & DATA SCIENCE/
+PyTorch · Pandas · NumPy · OpenCV · Google ADK · YOLO · Hugging Face · AI Agents
+```
 
 ## 🔹 `❯ ./stats --live`
 
