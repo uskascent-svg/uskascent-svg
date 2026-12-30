@@ -16,7 +16,7 @@
   <sub>365-day contribution landscape</sub>
 </p>
 
-##`❯ Contributions -- Snake`
+## `❯ Contributions -- Snake`
 
 <p align="center">
   <picture>
@@ -26,7 +26,7 @@
   </picture>
 </p>
 
-##`❯ Stats -- Github`
+## `❯ Stats -- Github`
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=uskascent-svg&show_icons=true&include_all_commits=true&hide_border=true&bg_color=07111F&title_color=63C8FF&icon_color=22D3EE&text_color=DCEBFF" alt="GitHub statistics for uskascent-svg"/>
@@ -55,11 +55,11 @@ Let's connect
   </a>
 </p>
 
-##`❯Play -- Profile`
+## `❯Play -- Profile`
 
 **[Launch the ASCENT U3 Interactive Terminal ↗](https://uskascent-svg.github.io/uskascent-svg/terminal.html)** — explore my background
 
-##❯ ls ~/projects --featured`
+## `❯ ls ~/projects --featured`
 
 Four security-focused projects spanning security operations, event triage, applied cryptography and evidence integrity. Project status, test evidence and limitations are stated explicitly.
 
@@ -70,7 +70,7 @@ Four security-focused projects spanning security operations, event triage, appli
 | **SOC-IO** | Offline-first SOC investigation toolkit that normalizes JSONL security events, applies transparent deterministic triage rules, supports opt-in Windows Sysmon collection, and records local analysis runs. | Python, JSONL, SQLite, Windows Sysmon, CLI, unittest | Experimental lab prototype; not a production SIEM. | [Repository](https://github.com/uskascent-svg/soc-io) |
 | **ASCENT StegoSafety** | Browser-side encrypted steganography for text, single files and multi-file ZIP bundles embedded in PNG images; local extraction with the same passphrase. | JavaScript, PNG LSB, Argon2id, XChaCha20-Poly1305, libsodium, JSZip, Playwright, pytest | Live web app; automated round-trip, wrong-password and tamper tests pass. Cross-device Android validation and independent security audit remain outstanding. | [Live app](https://ascent-stegosafety.onrender.com) · [Repository](https://github.com/uskascent-svg/StegoSafety) |
 
-## 🔹 `❯ ls ~/stack`
+## `❯ ls ~/stack`
 
 ```text
 PROGRAMMING & DEVELOPMENT/
@@ -100,7 +100,7 @@ PyTorch · Pandas · NumPy · OpenCV ·
 Google ADK · YOLO · Hugging Face · AI Agents
 ```
 
-##`❯ Stats -- Live`
+## `❯ Stats -- Live`
 
 <p align="center">
   <img src="./assets/langs.svg" height="350" alt="Terminal-style language distribution with percentages generated from public GitHub repositories"/>
@@ -115,7 +115,7 @@ utkarsh@cloud:~$ language-stats --source github
 utkarsh@cloud:~$ _
 ```
 
-## 🔹 About Me
+## `❯About Me`
 
 I am an Information Technology Engineering student at MET BKC IOE, Nashik, building toward **Security Operations, Detection Engineering and Cloud Security**.
 
@@ -131,7 +131,7 @@ My technical work is centered on practical security engineering: analyzing suspi
 
 **Career direction:** Grow from a strong SOC and detection-engineering foundation into cloud security and AI-assisted security engineering.
 
-## 🔹 `❯ ssh collab@utkarsh`
+## `❯ ssh collab@utkarsh`
 
 <div align="center">
 
