@@ -6,7 +6,7 @@
 
 ---
 
-## `❯ ./contributions --city`
+## `❯ Contributions -- City`
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="ASCENT U3 3D contribution city in electric blue, cyan and deep navy"/>
@@ -16,7 +16,7 @@
   <sub>365-day contribution landscape</sub>
 </p>
 
-## 🔹 `❯ ./contributions --snake`
+##`❯ Contributions -- Snake`
 
 <p align="center">
   <picture>
@@ -26,7 +26,7 @@
   </picture>
 </p>
 
-## 🔹 `❯ ./stats --github`
+##`❯ Stats -- Github`
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=uskascent-svg&show_icons=true&include_all_commits=true&hide_border=true&bg_color=07111F&title_color=63C8FF&icon_color=22D3EE&text_color=DCEBFF" alt="GitHub statistics for uskascent-svg"/>
@@ -55,11 +55,11 @@ Let's connect
   </a>
 </p>
 
-## 🔹 `❯ ./play --profile`
+##`❯Play -- Profile`
 
 **[Launch the ASCENT U3 Interactive Terminal ↗](https://uskascent-svg.github.io/uskascent-svg/terminal.html)** — explore my background
 
-## 🔹 `❯ ls ~/projects --featured`
+##❯ ls ~/projects --featured`
 
 Four security-focused projects spanning security operations, event triage, applied cryptography and evidence integrity. Project status, test evidence and limitations are stated explicitly.
 
@@ -74,25 +74,33 @@ Four security-focused projects spanning security operations, event triage, appli
 
 ```text
 PROGRAMMING & DEVELOPMENT/
-Python · C++ · C · Java · JavaScript · TypeScript · React · Tailwind CSS
+
+Python · C++ · C · Java · JavaScript · 
+TypeScript · React · Tailwind CSS
 
 OPERATING SYSTEMS & NETWORKING/
-Linux · Ubuntu · Kali Linux · TCP/IP · DNS · SSH · HTTP/HTTPS · Windows Server
+Linux · Ubuntu · Kali Linux · TCP/IP · 
+DNS · SSH · HTTP/HTTPS · Windows Server
 
 CYBERSECURITY/
-Wazuh · SIEM · Nmap · Wireshark · OWASP Top 10 · MITRE ATT&CK · Cryptography · Threat Detection
+Wazuh · SIEM · Nmap · Wireshark · 
+OWASP Top 10 · MITRE ATT&CK · 
+Cryptography · Threat Detection
 
 CLOUD & DEVOPS/
-AWS · Docker · Git · GitHub · Cloudflare · GitHub Actions · Render
+AWS · Docker · Git · GitHub ·
+Cloudflare · GitHub Actions · Render
 
 BACKEND & DATABASES/
-FastAPI · Flask · PostgreSQL · MySQL · SQLAlchemy · Supabase · SQLite · MongoDB
+FastAPI · Flask · PostgreSQL · MySQL · 
+SQLAlchemy · Supabase · SQLite · MongoDB
 
 AI & DATA SCIENCE/
-PyTorch · Pandas · NumPy · OpenCV · Google ADK · YOLO · Hugging Face · AI Agents
+PyTorch · Pandas · NumPy · OpenCV · 
+Google ADK · YOLO · Hugging Face · AI Agents
 ```
 
-## 🔹 `❯ ./stats --live`
+##`❯ Stats -- Live`
 
 <p align="center">
   <img src="./assets/langs.svg" height="350" alt="Terminal-style language distribution with percentages generated from public GitHub repositories"/>
@@ -105,28 +113,6 @@ utkarsh@cloud:~$ language-stats --source github
 > refresh: generated dynamically by stats service
 > note: percentages represent repository code, not skill level
 utkarsh@cloud:~$ _
-```
-
-## 🔹 `❯ cat ~/skills.md`
-
-- **Security operations:** Security-event normalization, deterministic alert triage, investigation workflows, detection-rule reasoning and security reporting.
-- **Threat analysis:** Phishing and suspicious-content analysis, indicator extraction, evidence-based findings and threat-intelligence enrichment concepts.
-- **Network security:** TCP/IP, DNS, OSI, TLS/HTTPS, VPN fundamentals and network-security analysis.
-- **Programming & application engineering:** Python, C++, Java, JavaScript, TypeScript, React, FastAPI, Flask and Node.js.
-- **Backend & data engineering:** REST API design, SQLAlchemy, PostgreSQL, MySQL, MongoDB, SQLite and database migrations.
-- **Cloud & infrastructure:** AWS, Azure, Google Cloud, Linux, Bash and Docker; building further depth in cloud security, IAM and infrastructure automation.
-- **Engineering workflow:** Git, GitHub, CI/CD, GitHub Actions, pytest, unit/regression testing and technical documentation.
-- **Applied security projects:** SOC-style event triage, explainable threat analysis, cryptographic integrity verification and auditability.
-
-**Working approach:** Build, test, document and validate security capabilities in authorized labs. Distinguish implemented functionality from planned integrations, experimental features and learning goals; never present a prototype as a production control.
-
-## 🔹 `❯ tail -f ~/learning.log`
-
-```text
-[building] Cloud computing, Linux, networking and automation
-[building] Security analysis and detection engineering
-[next]     SOC workflows, cloud security and infrastructure-as-code
-[always]   Documenting evidence, tests and limitations
 ```
 
 ## 🔹 About Me
